@@ -1,7 +1,8 @@
 # Emberfall Banner
 
-[![make.fun bounty](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/regret-1029/tactics-game.svg)](https://make.fun/c/best-turn-based-tactics-game-20261213-1600)
-[![make.fun entry](https://make.fun/badge/entry/regret-1029/tactics-game.svg)](https://make.fun/c/best-turn-based-tactics-game-20261213-1600)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/regret-1029/tactics-game/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/regret-1029/tactics-game/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 A lantern-lit turn-based tactics game in the browser. Five lantern-bearers
 hold a mountain-pass shrine against eight ash-wraiths and their Cinder
